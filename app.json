@@ -1,46 +1,59 @@
 {
-  "expo": {
-    "name": "talking-clock",
-    "slug": "talking-clock",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/images/clock.png",
-    "scheme": "talkingclock",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/clock.png"
-      },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "output": "static",
-      "favicon": "./assets/images/clock.png"
-    },
-    "plugins": [
-      "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/clock.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
-        }
-      ]
-    ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    }
-  }
+	"expo": {
+		"name": "Talking Clock",
+		"slug": "talking-clock",
+		"version": "1.0.0",
+		"orientation": "portrait",
+		"icon": "./assets/images/clock.png",
+		"scheme": "talkingclock",
+		"userInterfaceStyle": "automatic",
+		"newArchEnabled": true,
+		"ios": {
+			"supportsTablet": true
+		},
+		"android": {
+			"adaptiveIcon": {
+				"backgroundColor": "#E6F4FE",
+				"foregroundImage": "./assets/images/clock.png"
+			},
+			"edgeToEdgeEnabled": true,
+			"predictiveBackGestureEnabled": false,
+			"package": "com.kawserahmedroni.talkingclock",
+			"versionCode": 1,
+			"intentFilters": [
+				{
+					"action": "android.intent.action.TTS_SERVICE"
+				}
+			]
+		},
+		"web": {
+			"output": "static",
+			"favicon": "./assets/images/clock.png"
+		},
+		"plugins": [
+			"expo-router",
+			[
+				"expo-splash-screen",
+				{
+					"image": "./assets/images/clock.png",
+					"imageWidth": 200,
+					"resizeMode": "contain",
+					"backgroundColor": "#ffffff",
+					"dark": {
+						"backgroundColor": "#000000"
+					}
+				}
+			]
+		],
+		"experiments": {
+			"typedRoutes": true,
+			"reactCompiler": true
+		},
+		"extra": {
+			"router": {},
+			"eas": {
+				"projectId": "5d020fd8-197c-4810-bd71-199da844f515"
+			}
+		}
+	}
 }
